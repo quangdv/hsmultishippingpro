@@ -1,0 +1,8 @@
+v1.0.0 (12-21-2026)
+- [Feature] Added multi-address shipping support for PrestaShop 1.7, 8, and 9.
+- [Feature] Customers can enable multi-address delivery from the shopping cart or during the checkout addresses step.
+- [Feature] Customers can assign a separate delivery address to each product, duplicate a product to an additional address even at quantity 1, and split quantities of the same product across multiple addresses.
+- [Feature] Customers can choose a shipping carrier and add an optional delivery note separately for each destination address, with live shipping cost totals and a single combined payment.
+- [Feature] Automatically creates linked sub-orders sharing the same order reference, keeping each address's delivery note attached only to its own sub-order.
+- [Feature] Displays a clear breakdown of all related sub-orders and delivery notes on the order confirmation page, in customer order history, and on the Back Office order detail page.
+- [Feature] Added a dedicated Shipping > Multi Shipping Pro menu tab with Back Office settings to control availability on the cart page, checkout step, default toggle state, and quantity splitting.

@@ -1,0 +1,728 @@
+/**
+ * Multi Shipping Pro for PrestaShop 1.7, 8 & 9
+ *
+ * @author    PrestaMonster
+ * @copyright PrestaMonster
+ * @license   http://opensource.org/licenses/afl-3.0.php  Academic Free License (AFL 3.0)
+ */
+
+/* Multi Shipping Pro - Scoped Front Office Styles */
+
+.hsms-hidden,
+.hsms-native-hidden {
+  display: none;
+}
+
+.hsms-is-busy {
+  opacity: 0.6;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Cart Page Toggle Box                                                       */
+/* -------------------------------------------------------------------------- */
+
+.hsms-cart-box {
+  margin: 1rem 0 1.25rem;
+  border: 1px solid #e2e6ea;
+  border-left: 3px solid #2fb5d2;
+  border-radius: 6px;
+  background-color: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.hsms-cart-box:hover {
+  border-color: #cfd8df;
+  border-left-color: #24a0bb;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.hsms-cart-box .card-block {
+  padding: 1rem 1.25rem;
+}
+
+.hsms-toggle-label {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: #232323;
+  line-height: 1.4;
+}
+
+.hsms-toggle-label input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  flex-shrink: 0;
+  accent-color: #2fb5d2;
+  cursor: pointer;
+}
+
+.hsms-hint {
+  margin: 0.5rem 0 0 1.7rem;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: #5c6670;
+}
+
+.hsms-feedback {
+  margin-top: 0.75rem;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid #f1c2c6;
+  border-radius: 5px;
+  background-color: #fdf2f3;
+  color: #842029;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Checkout Step 2: Multi-Address Product Matrix                              */
+/* -------------------------------------------------------------------------- */
+
+.hsms-addresses-panel {
+  margin: 1rem 0 1.25rem;
+  border: 1px solid #dfe4e8;
+  border-radius: 6px;
+  background-color: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.hsms-toggle-bar {
+  padding: 0.9rem 1.25rem;
+  background-color: #f8fafb;
+  border-bottom: 1px solid #e6eaee;
+}
+
+.hsms-addresses-panel > .hsms-feedback {
+  margin: 0.75rem 1.25rem 0;
+}
+
+.hsms-notice {
+  margin: 1rem 1.25rem;
+  padding: 0.8rem 1rem;
+  border-radius: 5px;
+  background-color: #f2f9fb;
+  border: 1px solid #cbe7ee;
+  color: #1f5a67;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.hsms-add-address-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #1e95af;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.hsms-add-address-link:hover {
+  color: #136e82;
+  text-decoration: underline;
+}
+
+.hsms-notice .hsms-add-address-link {
+  margin-left: 0.35rem;
+  text-decoration: underline;
+}
+
+.hsms-address-matrix {
+  padding: 0.25rem 1.25rem 1rem;
+}
+
+.hsms-matrix-header,
+.hsms-matrix-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) 108px minmax(0, 1.65fr);
+  gap: 0.85rem;
+  align-items: center;
+  padding: 0.85rem 0.25rem;
+}
+
+.hsms-matrix-header {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #6b7280;
+  padding-top: 0.85rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid #dfe4e8;
+}
+
+.hsms-matrix-row {
+  align-items: start;
+  border-bottom: 1px solid #eef1f4;
+  transition: background-color 0.15s ease;
+}
+
+.hsms-matrix-row:hover {
+  background-color: #fafcfd;
+}
+
+.hsms-row-split {
+  background-color: #f7fbfd;
+}
+
+.hsms-row-split:hover {
+  background-color: #f0f8fb;
+}
+
+.hsms-row-split .hsms-product-cell {
+  border-left: 3px solid #2fb5d2;
+  padding-left: 0.6rem;
+}
+
+.hsms-col-product,
+.hsms-col-qty,
+.hsms-col-address {
+  min-width: 0;
+}
+
+.hsms-product-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.hsms-product-thumb {
+  width: 52px;
+  height: 52px;
+  object-fit: cover;
+  border-radius: 5px;
+  border: 1px solid #e5e8ec;
+  background-color: #fff;
+  flex-shrink: 0;
+}
+
+.hsms-product-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+}
+
+.hsms-product-name {
+  font-weight: 600;
+  color: #232323;
+  font-size: 0.9rem;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+.hsms-product-name:hover {
+  color: #1e95af;
+}
+
+.hsms-product-attr {
+  font-size: 0.8rem;
+  color: #6b7280;
+  line-height: 1.25;
+}
+
+.hsms-badge-virtual {
+  display: inline-block;
+  width: fit-content;
+  padding: 0.12rem 0.45rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  border-radius: 3px;
+  background-color: #eceff2;
+  color: #495057;
+}
+
+.hsms-qty-control {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #cfd6dc;
+  border-radius: 5px;
+  background-color: #fff;
+  overflow: hidden;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.hsms-qty-control:focus-within {
+  border-color: #2fb5d2;
+  box-shadow: 0 0 0 2px rgba(47, 181, 210, 0.16);
+}
+
+.hsms-qty-btn {
+  width: 30px;
+  height: 34px;
+  border: 0;
+  background-color: #f5f7f9;
+  color: #2d3748;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.hsms-qty-btn:hover {
+  background-color: #e6f4f7;
+  color: #157488;
+}
+
+.hsms-qty-input {
+  width: 44px;
+  height: 34px;
+  border: 0;
+  border-left: 1px solid #e6eaee;
+  border-right: 1px solid #e6eaee;
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #232323;
+  background-color: #fff;
+  padding: 0;
+  appearance: textfield;
+}
+
+.hsms-qty-input::-webkit-outer-spin-button,
+.hsms-qty-input::-webkit-inner-spin-button {
+  appearance: none;
+  margin: 0;
+}
+
+.hsms-address-select {
+  width: 100%;
+  max-width: 100%;
+  min-height: 36px;
+  padding: 0.4rem 0.65rem;
+  border: 1px solid #cfd6dc;
+  border-radius: 5px;
+  background-color: #fff;
+  color: #232323;
+  font-size: 0.875rem;
+  box-sizing: border-box;
+  text-overflow: ellipsis;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.hsms-address-select:focus {
+  border-color: #2fb5d2;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(47, 181, 210, 0.16);
+}
+
+.hsms-row-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.4rem;
+}
+
+.hsms-link-btn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #1e95af;
+  font-size: 0.78rem;
+  font-weight: 500;
+  text-decoration: underline;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.hsms-link-btn:hover {
+  color: #136e82;
+}
+
+.hsms-link-danger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  color: #c9302c;
+  text-decoration: none;
+}
+
+.hsms-link-danger:hover {
+  color: #9e211d;
+  text-decoration: none;
+}
+
+.hsms-icon-delete {
+  font-size: 16px;
+  line-height: 1;
+  color: inherit;
+}
+
+.hsms-matrix-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  padding-top: 0.9rem;
+  margin-top: 0.25rem;
+}
+
+.hsms-summary-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #186475;
+  background-color: #e9f6f9;
+  border: 1px solid #bce4ec;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Checkout Step 3: Per-Address Shipping Groups (Classic Native Match)        */
+/* -------------------------------------------------------------------------- */
+
+.hsms-shipping-groups {
+  margin-bottom: 1.25rem;
+}
+
+.hsms-shipping-intro {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  margin: 0 0 0.85rem;
+  color: #232323;
+}
+
+.hsms-shipping-card {
+  border: 1px solid #dfe4e8;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  background-color: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+.hsms-shipping-card-header {
+  padding: 0.8rem 1rem;
+  background-color: #f8fafb;
+  border-bottom: 1px solid #e6eaee;
+}
+
+.hsms-shipping-address {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.6rem;
+  align-items: baseline;
+}
+
+.hsms-address-alias {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: #232323;
+}
+
+.hsms-address-line {
+  font-size: 0.85rem;
+  color: #5c6670;
+}
+
+.hsms-shipping-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.55rem;
+}
+
+.hsms-shipping-item-chip {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+  background-color: #e9f6f9;
+  border: 1px solid #cbe7ee;
+  color: #186475;
+}
+
+.hsms-shipping-card-body {
+  padding: 0.75rem 0.75rem 0.25rem;
+}
+
+.hsms-delivery-options .delivery-option {
+  margin-left: 0;
+  margin-right: 0;
+  margin-bottom: 0.625rem;
+  display: flex;
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.hsms-delivery-options .delivery-option:hover {
+  border-color: #cbe7ee;
+  background-color: #f5fbfc;
+}
+
+.hsms-delivery-options .hsms-carrier-selected {
+  border-color: #2fb5d2;
+  background-color: #f2fafc;
+}
+
+.hsms-delivery-options .delivery-option .delivery-option-2 {
+  cursor: pointer;
+  margin-bottom: 0;
+  padding-left: 0.25rem;
+  padding-right: 0.5rem;
+}
+
+.hsms-delivery-options .hsms-carrier-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.hsms-delivery-options .hsms-carrier-col-name,
+.hsms-delivery-options .hsms-carrier-col-delay,
+.hsms-delivery-options .hsms-carrier-col-price {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+.hsms-delivery-options .hsms-carrier-inner {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.hsms-delivery-options .hsms-carrier-logo {
+  flex: 0 0 56px;
+  width: 56px;
+  min-height: 1px;
+  text-align: center;
+}
+
+.hsms-delivery-options .hsms-carrier-logo img {
+  max-width: 56px;
+  max-height: 44px;
+  object-fit: contain;
+}
+
+.hsms-delivery-options .hsms-carrier-name-wrap {
+  flex: 1 1 auto;
+  min-width: 0;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+.hsms-delivery-options .carrier-name {
+  display: inline-block;
+  margin-bottom: 0;
+  color: #232323;
+  word-break: normal;
+  overflow-wrap: normal;
+  hyphens: none;
+}
+
+.hsms-delivery-options .carrier-delay {
+  display: inline-block;
+  color: #5c6670;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+.hsms-delivery-options .carrier-price {
+  display: inline-block;
+  white-space: nowrap;
+  font-weight: 600;
+  color: #232323;
+}
+
+.hsms-delivery-options .hsms-price-free {
+  color: #1c7c54;
+}
+
+.hsms-no-carrier-alert {
+  margin: 0.25rem 0 0.5rem;
+  border-radius: 5px;
+}
+
+.hsms-address-note {
+  margin-top: 0.35rem;
+  margin-bottom: 0.65rem;
+  padding-top: 0.7rem;
+  border-top: 1px dashed #e2e7eb;
+}
+
+.hsms-address-note-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.hsms-address-note-label {
+  margin: 0;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #3f4b56;
+}
+
+.hsms-note-status {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #1c7c54;
+}
+
+.hsms-note-input {
+  width: 100%;
+  min-height: 58px;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #cfd6dc;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: #232323;
+  background-color: #fff;
+  resize: vertical;
+  box-sizing: border-box;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.hsms-note-input:focus {
+  border-color: #2fb5d2;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(47, 181, 210, 0.16);
+}
+
+.hsms-order-note {
+  margin-top: 0.35rem;
+  padding: 0.28rem 0.5rem;
+  border-left: 2px solid #2fb5d2;
+  background-color: #f4fafc;
+  font-size: 0.8rem;
+  color: #3f4b56;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Order Confirmation & Customer Order Detail                                 */
+/* -------------------------------------------------------------------------- */
+
+.hsms-order-group {
+  margin: 1.25rem 0;
+  border: 1px solid #dfe4e8;
+  border-radius: 6px;
+  background-color: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+.hsms-order-group .card-block {
+  padding: 1.15rem 1.25rem;
+}
+
+.hsms-order-group-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #232323;
+  margin: 0 0 0.45rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid #eef1f4;
+}
+
+.hsms-order-group-intro {
+  font-size: 0.875rem;
+  color: #5c6670;
+  margin: 0 0 0.9rem;
+}
+
+.hsms-order-table-wrap {
+  overflow-x: auto;
+  border-radius: 5px;
+  border: 1px solid #e6eaee;
+}
+
+.hsms-order-table {
+  margin-bottom: 0;
+  font-size: 0.875rem;
+  border: 0;
+}
+
+.hsms-order-table thead th {
+  background-color: #f8fafb;
+  color: #4b5563;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border-bottom: 1px solid #dfe4e8;
+  padding: 0.7rem 0.8rem;
+  white-space: nowrap;
+}
+
+.hsms-order-table tbody td {
+  padding: 0.75rem 0.8rem;
+  vertical-align: top;
+  border-color: #eef1f4;
+  color: #2d3748;
+}
+
+.hsms-current-order-row {
+  background-color: #f2fafc;
+}
+
+.hsms-current-badge {
+  display: inline-block;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  background-color: #e9f6f9;
+  border: 1px solid #bce4ec;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #186475;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Responsive Mobile Rules                                                    */
+/* -------------------------------------------------------------------------- */
+
+@media (max-width: 767px) {
+  .hsms-address-matrix {
+    padding: 0.25rem 0.9rem 0.9rem;
+  }
+
+  .hsms-matrix-header {
+    display: none;
+  }
+
+  .hsms-matrix-row {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+
+  .hsms-delivery-options .delivery-option {
+    align-items: flex-start;
+  }
+
+  .hsms-delivery-options .hsms-carrier-logo:empty {
+    display: none;
+  }
+
+  .hsms-delivery-options .hsms-carrier-col-delay,
+  .hsms-delivery-options .hsms-carrier-col-price {
+    margin-top: 0.25rem;
+  }
+
+  .hsms-order-group .card-block {
+    padding: 0.95rem 1rem;
+  }
+}

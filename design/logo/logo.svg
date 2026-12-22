@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d2a3b"/>
+      <stop offset="55%" stop-color="#11384d"/>
+      <stop offset="100%" stop-color="#0a202d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#34cbe8" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#34cbe8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tealGrad" gradientUnits="userSpaceOnUse" x1="150" y1="120" x2="360" y2="390">
+      <stop offset="0%" stop-color="#7ceaff"/>
+      <stop offset="50%" stop-color="#3cd0ea"/>
+      <stop offset="100%" stop-color="#1ca7c2"/>
+    </linearGradient>
+    <linearGradient id="pinTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7ceaff"/>
+      <stop offset="100%" stop-color="#22b8d6"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#06131b" flood-opacity="0.42"/>
+    </filter>
+  </defs>
+
+  <!-- Rounded icon tile -->
+  <rect x="0" y="0" width="512" height="512" rx="108" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="512" height="512" rx="108" fill="url(#glow)"/>
+  <rect x="10" y="10" width="492" height="492" rx="98" fill="none" stroke="#4fd5ee" stroke-opacity="0.24" stroke-width="4"/>
+
+  <!-- Subtle curved split routes from shipping hub to 3 delivery pins -->
+  <g fill="none" stroke="url(#tealGrad)" stroke-linecap="round" stroke-linejoin="round" opacity="0.96">
+    <!-- Top route -->
+    <path d="M 196 244 C 254 244, 260 128, 344 128" stroke-width="18"/>
+    <!-- Middle route -->
+    <path d="M 200 256 L 358 256" stroke-width="18"/>
+    <!-- Bottom route -->
+    <path d="M 196 268 C 254 268, 260 384, 344 384" stroke-width="18"/>
+  </g>
+
+  <!-- Central shipping parcel / truck hub on the left -->
+  <g filter="url(#softShadow)">
+    <rect x="64" y="182" width="144" height="148" rx="30" fill="#ffffff"/>
+    <!-- Clean minimal truck silhouette inside hub -->
+    <rect x="86" y="218" width="66" height="54" rx="8" fill="#0d2a3b"/>
+    <path d="M 156 232 L 178 232 C 183 232 186 236 186 241 L 186 272 L 156 272 Z" fill="#1fa8c4"/>
+    <path d="M 162 239 L 175 239 C 178 239 179 241 179 244 L 179 253 L 162 253 Z" fill="#d8f6fc"/>
+    <circle cx="110" cy="276" r="14" fill="#ffffff"/>
+    <circle cx="110" cy="276" r="8" fill="#0d2a3b"/>
+    <circle cx="168" cy="276" r="14" fill="#ffffff"/>
+    <circle cx="168" cy="276" r="8" fill="#0d2a3b"/>
+  </g>
+
+  <!-- Destination Pin 1 (Top right) -->
+  <g filter="url(#softShadow)" transform="translate(362, 72)">
+    <path d="M 38 0 C 17 0 0 17 0 38 C 0 68 38 112 38 112 C 38 112 76 68 76 38 C 76 17 59 0 38 0 Z" fill="url(#pinTop)"/>
+    <circle cx="38" cy="37" r="16" fill="#0d2a3b"/>
+    <circle cx="38" cy="37" r="7" fill="#ffffff"/>
+  </g>
+
+  <!-- Destination Pin 2 (Middle right - highlighted white) -->
+  <g filter="url(#softShadow)" transform="translate(378, 198)">
+    <path d="M 38 0 C 17 0 0 17 0 38 C 0 68 38 112 38 112 C 38 112 76 68 76 38 C 76 17 59 0 38 0 Z" fill="#ffffff"/>
+    <circle cx="38" cy="37" r="16" fill="#1fa8c4"/>
+    <circle cx="38" cy="37" r="7" fill="#0d2a3b"/>
+  </g>
+
+  <!-- Destination Pin 3 (Bottom right) -->
+  <g filter="url(#softShadow)" transform="translate(362, 322)">
+    <path d="M 38 0 C 17 0 0 17 0 38 C 0 68 38 112 38 112 C 38 112 76 68 76 38 C 76 17 59 0 38 0 Z" fill="url(#pinTop)"/>
+    <circle cx="38" cy="37" r="16" fill="#0d2a3b"/>
+    <circle cx="38" cy="37" r="7" fill="#ffffff"/>
+  </g>
+</svg>

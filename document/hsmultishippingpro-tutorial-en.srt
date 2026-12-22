@@ -1,0 +1,91 @@
+1
+00:00:00,100 --> 00:00:03,699
+Welcome to Multi Shipping Pro for PrestaShop 1.7, 8, and 9!
+
+2
+00:00:03,699 --> 00:00:16,510
+In this quick guide, you will see how to configure the module, let customers ship products to multiple delivery addresses, choose carriers and order notes for each destination, and manage the linked sub-orders.
+
+3
+00:00:17,160 --> 00:00:21,966
+After installing the module, open Shipping, then Multi Shipping Pro in your Back Office.
+
+4
+00:00:21,966 --> 00:00:27,810
+The health check banner at the top confirms that the Cart override is active and ready for your storefront.
+
+5
+00:00:28,460 --> 00:00:31,388
+Below the health check, you have five clear options.
+
+6
+00:00:31,388 --> 00:00:41,917
+You can enable or disable multi-shipping globally, start new carts checked by default, show the toggle on the cart page or checkout addresses step, and allow splitting product quantities.
+
+7
+00:00:41,917 --> 00:00:43,550
+Click Save when you are done.
+
+8
+00:00:44,200 --> 00:00:51,439
+On the storefront shopping cart page, customers simply check the option to specify a delivery address for each individual product.
+
+9
+00:00:51,439 --> 00:00:54,780
+Their preference saves instantly without reloading the page.
+
+10
+00:00:55,430 --> 00:01:00,487
+During checkout step two, the multi-address panel appears right above the Continue button.
+
+11
+00:01:00,487 --> 00:01:13,578
+Customers can assign each product to a saved address, choose Ship to multiple addresses from the dropdown even at quantity one, adjust quantities inline with the minus and plus buttons, or remove extra lines using the red trash icon.
+
+12
+00:01:13,578 --> 00:01:17,960
+Every duplicated row keeps its thumbnail so each shipment stays crystal clear.
+
+13
+00:01:18,610 --> 00:01:23,211
+In step three, products are grouped into one clean card per delivery address.
+
+14
+00:01:23,211 --> 00:01:28,649
+Customers pick a carrier using the familiar Classic layout with live shipping cost updates.
+
+15
+00:01:28,649 --> 00:01:38,210
+Each card also includes its own auto-saved order note field, hiding the single global comment box so instructions stay strictly separated for every destination.
+
+16
+00:01:38,860 --> 00:01:47,138
+After one single combined payment, PrestaShop automatically creates separate linked sub-orders sharing the exact same order reference.
+
+17
+00:01:47,138 --> 00:01:56,280
+On the confirmation page, customers review each shipment ID, destination address, carrier, shipping cost, total, and its own separate delivery note.
+
+18
+00:01:56,930 --> 00:02:02,256
+Inside their account order history, customers see a Related Shipments card on every linked order.
+
+19
+00:02:02,256 --> 00:02:08,570
+The current shipment is highlighted with a Viewing badge, and clicking View jumps directly to any sibling shipment.
+
+20
+00:02:09,220 --> 00:02:14,674
+In the Back Office, opening any linked order reveals the Multi-Address Order Group panel.
+
+21
+00:02:14,674 --> 00:02:26,380
+Store staff can inspect every destination, carrier, item, live status badge, shipping fee, total, and each shipment’s individual customer note—then switch between sibling orders in one click.
+
+22
+00:02:27,030 --> 00:02:44,944
+With Multi Shipping Pro, you get clean architecture with a single minimal override, five ready-to-use languages including English, French, German, Italian, and Spanish, and a complete PrestaShop 1.6-style multi-address experience modernized for PrestaShop 1.7, 8, and 9.
+
+23
+00:02:44,944 --> 00:02:46,470
+Thank you for watching!

@@ -1,0 +1,86 @@
+/**
+ * Multi Shipping Pro for PrestaShop 1.7, 8 & 9
+ *
+ * @author    PrestaMonster
+ * @copyright PrestaMonster
+ * @license   http://opensource.org/licenses/afl-3.0.php  Academic Free License (AFL 3.0)
+ */
+
+/* Multi Shipping Pro - Scoped Back Office Styles */
+
+.hsms-admin-card {
+  border: 1px solid #dbe2e8;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.hsms-admin-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+.hsms-admin-header .material-icons {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.hsms-admin-version {
+  margin-left: auto;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+}
+
+.hsms-admin-desc {
+  color: #4f5b66;
+  font-size: 0.9rem;
+  margin-bottom: 0.9rem;
+}
+
+.hsms-admin-table thead th {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #4f5b66;
+  background-color: #f6f8fa;
+  white-space: nowrap;
+  padding: 0.65rem 0.75rem;
+}
+
+.hsms-admin-table tbody td {
+  vertical-align: middle;
+  padding: 0.65rem 0.75rem;
+}
+
+.hsms-admin-state-badge {
+  display: inline-block;
+  padding: 0.25rem 0.55rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.hsms-admin-current-pill {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  background-color: #eef3f7;
+  color: #4f5b66;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.hsms-admin-order-note {
+  margin-top: 0.3rem;
+  padding: 0.25rem 0.45rem;
+  border-left: 2px solid #25b9d7;
+  background-color: #f4fafc;
+  font-size: 0.78rem;
+  color: #3f4b56;
+}

@@ -1,0 +1,4 @@
+packages/
+.env.harness.local
+src/hsmultishippingpro/config.xml
+webpack/node_modules/

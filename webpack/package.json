@@ -1,0 +1,14 @@
+{
+  "name": "hsmultishippingpro-webpack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Webpack 5 bundler for hsmultishippingpro Front Office JavaScript",
+  "scripts": {
+    "build": "webpack",
+    "watch": "webpack -w"
+  },
+  "devDependencies": {
+    "webpack": "^5.93.0",
+    "webpack-cli": "^5.1.4"
+  }
+}

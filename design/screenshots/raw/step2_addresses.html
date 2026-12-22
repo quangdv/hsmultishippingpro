@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Step 2 Addresses</title>
+<link rel="stylesheet" href="http://prestashop900.com/themes/classic/assets/css/theme.css">
+<link rel="stylesheet" href="file:///D:/Modules/hsmultishippingpro/src/hsmultishippingpro/views/css/front.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap">
+<style>
+  body { background: #fff; font-family: 'Noto Sans', Arial, sans-serif; margin: 0; padding: 20px; }
+  .preview-frame { max-width: 820px; margin: 0 auto; }
+  .material-icons { font-family: 'Material Icons'; font-style: normal; display: inline-block; vertical-align: middle; }
+  
+</style>
+</head>
+<body><div class="preview-frame"><div
+  id="hsms-addresses-panel"
+  class="hsms-addresses-panel"
+  data-enabled="1"
+  data-multi-active="1"
+  data-new-address-url="http://prestashop900.com/order?newAddress=delivery"
+>
+  <div class="hsms-toggle-bar">
+    <label class="hsms-toggle-label" for="hsms-enable-checkout">
+      <input
+        type="checkbox"
+        id="hsms-enable-checkout"
+        class="hsms-checkout-toggle"
+        value="1"
+        checked="checked"      />
+      <span class="hsms-toggle-text">
+        Ship products to multiple delivery addresses
+      </span>
+    </label>
+  </div>
+
+  <div class="hsms-feedback hsms-hidden" role="alert"></div>
+
+            <div class="hsms-address-matrix">
+        <div class="hsms-matrix-header">
+          <div class="hsms-col-product">Product</div>
+          <div class="hsms-col-qty">Qty</div>
+          <div class="hsms-col-address">Shipping address</div>
+        </div>
+
+                              <div
+              class="hsms-matrix-row hsms-row-first"
+              data-id-allocation="63"
+            >
+              <div class="hsms-col-product">
+                <div class="hsms-product-cell">
+                                      <img
+                      class="hsms-product-thumb"
+                      src="http://prestashop900.com/21-small_default/brown-bear-printed-sweater.jpg"
+                      alt="Hummingbird printed sweater"
+                      loading="lazy"
+                    />
+                                    <div class="hsms-product-meta">
+                    <a class="hsms-product-name" href="http://prestashop900.com/2-brown-bear-printed-sweater.html">
+                      Hummingbird printed sweater
+                    </a>
+                                          <span class="hsms-product-attr">S</span>
+                                                          </div>
+                </div>
+              </div>
+
+              <div class="hsms-col-qty">
+                <div class="hsms-qty-control">
+                  <button
+                    type="button"
+                    class="hsms-qty-btn hsms-qty-minus"
+                    data-id-allocation="63"
+                    data-can-zero="1"
+                    aria-label="Decrease quantity"
+                  >-</button>
+                  <input
+                    type="number"
+                    min="0"
+                    value="1"
+                    class="hsms-qty-input"
+                    data-id-allocation="63"
+                    data-prev-qty="1"
+                    aria-label="Quantity"
+                  />
+                  <button
+                    type="button"
+                    class="hsms-qty-btn hsms-qty-plus"
+                    data-id-allocation="63"
+                    aria-label="Increase quantity"
+                  >+</button>
+                </div>
+              </div>
+
+              <div class="hsms-col-address">
+                <select
+                  class="hsms-address-select form-control"
+                  data-id-allocation="63"
+                  data-prev-address="22"
+                  aria-label="Shipping address"
+                >
+                  <option value="-1">Create a new address</option>
+                                      <option
+                      value="22"
+                      selected="selected"                    >
+                      Home Address - 16 Rue de la Paix, Paris
+                    </option>
+                                      <option
+                      value="23"
+                                          >
+                      Office Address - 100 Main Street, Miami
+                    </option>
+                                                    </select>
+                                  <div class="hsms-row-links">
+                                                              <button
+                        type="button"
+                        class="hsms-link-btn hsms-link-danger hsms-btn-remove"
+                        data-id-allocation="63"
+                      >
+                        <i class="material-icons hsms-icon-delete" aria-hidden="true">&#xE872;</i>
+                        <span>Remove</span>
+                      </button>
+                                      </div>
+                              </div>
+            </div>
+                      <div
+              class="hsms-matrix-row hsms-row-split"
+              data-id-allocation="65"
+            >
+              <div class="hsms-col-product">
+                <div class="hsms-product-cell">
+                                      <img
+                      class="hsms-product-thumb"
+                      src="http://prestashop900.com/21-small_default/brown-bear-printed-sweater.jpg"
+                      alt="Hummingbird printed sweater"
+                      loading="lazy"
+                    />
+                                    <div class="hsms-product-meta">
+                    <a class="hsms-product-name" href="http://prestashop900.com/2-brown-bear-printed-sweater.html">
+                      Hummingbird printed sweater
+                    </a>
+                                          <span class="hsms-product-attr">S</span>
+                                                          </div>
+                </div>
+              </div>
+
+              <div class="hsms-col-qty">
+                <div class="hsms-qty-control">
+                  <button
+                    type="button"
+                    class="hsms-qty-btn hsms-qty-minus"
+                    data-id-allocation="65"
+                    data-can-zero="1"
+                    aria-label="Decrease quantity"
+                  >-</button>
+                  <input
+                    type="number"
+                    min="0"
+                    value="1"
+                    class="hsms-qty-input"
+                    data-id-allocation="65"
+                    data-prev-qty="1"
+                    aria-label="Quantity"
+                  />
+                  <button
+                    type="button"
+                    class="hsms-qty-btn hsms-qty-plus"
+                    data-id-allocation="65"
+                    aria-label="Increase quantity"
+                  >+</button>
+                </div>
+              </div>
+
+              <div class="hsms-col-address">
+                <select
+                  class="hsms-address-select form-control"
+                  data-id-allocation="65"
+                  data-prev-address="23"
+                  aria-label="Shipping address"
+                >
+                  <option value="-1">Create a new address</option>
+                                      <option
+                      value="22"
+                                          >
+                      Home Address - 16 Rue de la Paix, Paris
+                    </option>
+                                      <option
+                      value="23"
+                      selected="selected"                    >
+                      Office Address - 100 Main Street, Miami
+                    </option>
+                                                    </select>
+                                  <div class="hsms-row-links">
+                                                              <button
+                        type="button"
+                        class="hsms-link-btn hsms-link-danger hsms-btn-remove"
+                        data-id-allocation="65"
+                      >
+                        <i class="material-icons hsms-icon-delete" aria-hidden="true">&#xE872;</i>
+                        <span>Remove</span>
+                      </button>
+                                      </div>
+                              </div>
+            </div>
+                                        <div
+              class="hsms-matrix-row hsms-row-first"
+              data-id-allocation="64"
+            >
+              <div class="hsms-col-product">
+                <div class="hsms-product-cell">
+                                      <img
+                      class="hsms-product-thumb"
+                      src="http://prestashop900.com/3-small_default/the-best-is-yet-to-come-framed-poster.jpg"
+                      alt="The best is yet to come&#039; Framed poster"
+                      loading="lazy"
+                    />
+                                    <div class="hsms-product-meta">
+                    <a class="hsms-product-name" href="http://prestashop900.com/3-the-best-is-yet-to-come-framed-poster.html">
+                      The best is yet to come&#039; Framed poster
+                    </a>
+                                          <span class="hsms-product-attr">40x60cm</span>
+                                                          </div>
+                </div>
+              </div>
+
+              <div class="hsms-col-qty">
+                <div class="hsms-qty-control">
+                  <button
+                    type="button"
+                    class="hsms-qty-btn hsms-qty-minus"
+                    data-id-allocation="64"
+                    data-can-zero="0"
+                    aria-label="Decrease quantity"
+                  >-</button>
+                  <input
+                    type="number"
+                    min="1"
+                    value="1"
+                    class="hsms-qty-input"
+                    data-id-allocation="64"
+                    data-prev-qty="1"
+                    aria-label="Quantity"
+                  />
+                  <button
+                    type="button"
+                    class="hsms-qty-btn hsms-qty-plus"
+                    data-id-allocation="64"
+                    aria-label="Increase quantity"
+                  >+</button>
+                </div>
+              </div>
+
+              <div class="hsms-col-address">
+                <select
+                  class="hsms-address-select form-control"
+                  data-id-allocation="64"
+                  data-prev-address="23"
+                  aria-label="Shipping address"
+                >
+                  <option value="-1">Create a new address</option>
+                                      <option
+                      value="22"
+                                          >
+                      Home Address - 16 Rue de la Paix, Paris
+                    </option>
+                                      <option
+                      value="23"
+                      selected="selected"                    >
+                      Office Address - 100 Main Street, Miami
+                    </option>
+                                                        <option value="-2">Ship to multiple addresses</option>
+                                  </select>
+                              </div>
+            </div>
+                  
+        <div class="hsms-matrix-footer">
+          <a class="hsms-add-address-link" href="http://prestashop900.com/order?newAddress=delivery">
+            + Add a new delivery address
+          </a>
+          <span class="hsms-summary-badge">
+                          Shipping to 2 separate addresses
+                      </span>
+        </div>
+      </div>
+      </div>
+<div style="text-align:right;margin-top:6px;"><button type="button" class="btn btn-primary" style="padding:10px 26px;font-weight:600;">CONTINUE</button></div></div></body>
+</html>
